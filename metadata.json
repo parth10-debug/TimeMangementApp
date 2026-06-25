@@ -1,0 +1,6 @@
+{
+  "name": "TimePilot",
+  "description": "Autonomous AI time-management agent that organizes, schedules, and replans your day dynamically using the Eisenhower Matrix and Pomodoro blocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

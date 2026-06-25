@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Glowing backdrop circle behind the pilot's head -->
+    <path
+        android:pathData="M 54, 30 m -18, 0 a 18,18 0 1,0 36,0 a 18,18 0 1,0 -36,0"
+        android:fillColor="#156366F1" />
+
+    <!-- Helmet Base / Shell -->
+    <path
+        android:pathData="M 44,22 C 44,14 47,12 54,12 C 61,12 64,14 64,22 C 64,28 61,31 54,31 C 47,31 44,28 44,22 Z"
+        android:fillColor="#E2E8F0" />
+
+    <!-- Visor (Glowing Amber-Orange Neon) -->
+    <path
+        android:pathData="M 45,20 C 45,17 47,16 54,16 C 61,16 63,17 63,20 C 63,25 61,26 54,26 C 47,25 45,25 45,20 Z"
+        android:fillColor="#F59E0B" />
+    <path
+        android:pathData="M 47,21 H 61 V 23 H 47 Z"
+        android:fillColor="#FFE082" />
+
+    <!-- Visor shine -->
+    <path
+        android:pathData="M 49,18 Q 51,19 53,18"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Collar / Neck support -->
+    <path
+        android:pathData="M 48,31 H 56 V 34 H 48 Z"
+        android:fillColor="#64748B" />
+
+    <!-- Shoulders & Chest Plate Base (Confident standing pose) -->
+    <path
+        android:pathData="M 34,36 L 74,36 L 72,62 L 36,62 Z"
+        android:fillColor="#1E1F26"
+        android:strokeColor="#334155"
+        android:strokeWidth="1" />
+
+    <!-- Premium Indigo Chest Highlights -->
+    <path
+        android:pathData="M 34,36 L 40,42 H 68 L 74,36 Z"
+        android:fillColor="#336366F1" />
+
+    <!-- Left Arm (Hand on hip / confident side) -->
+    <path
+        android:pathData="M 34,36 L 26,48 L 30,52 L 36,44 Z"
+        android:fillColor="#0F172A"
+        android:strokeColor="#475569"
+        android:strokeWidth="1" />
+
+    <!-- Right Arm (Hand on hip / confident side) -->
+    <path
+        android:pathData="M 74,36 L 82,48 L 78,52 L 72,44 Z"
+        android:fillColor="#0F172A"
+        android:strokeColor="#475569"
+        android:strokeWidth="1" />
+
+    <!-- Legs (Confident wide stance) -->
+    <!-- Left Leg -->
+    <path
+        android:pathData="M 40,62 H 47 V 84 H 39 L 37,80 Z"
+        android:fillColor="#334155"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1" />
+    <!-- Right Leg -->
+    <path
+        android:pathData="M 61,62 H 68 V 84 H 60 L 59,80 Z"
+        android:fillColor="#334155"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1" />
+
+    <!-- Boots -->
+    <path
+        android:pathData="M 37,80 H 47 V 85 H 36 Z"
+        android:fillColor="#0F172A" />
+    <path
+        android:pathData="M 60,80 H 70 V 85 H 59 Z"
+        android:fillColor="#0F172A" />
+
+    <!-- Belt -->
+    <path
+        android:pathData="M 36,59 H 72 V 62 H 36 Z"
+        android:fillColor="#0F172A" />
+    <path
+        android:pathData="M 51,58 H 57 V 63 H 51 Z"
+        android:fillColor="#F59E0B" />
+
+    <!-- TIME TEXT: Highly styled neon amber paths in the center chest -->
+    <!-- T -->
+    <path
+        android:pathData="M 39,45 h 8 v 2 h -3 v 6 h -2 v -6 h -3 z"
+        android:fillColor="#F59E0B" />
+    <!-- I -->
+    <path
+        android:pathData="M 49,45 h 2 v 8 h -2 z"
+        android:fillColor="#F59E0B" />
+    <!-- M -->
+    <path
+        android:pathData="M 53,53 v -8 h 2 L 57,48 L 59,45 h 2 v 8 h -2 v -5 L 57,50 L 55,48 v 5 z"
+        android:fillColor="#F59E0B" />
+    <!-- E -->
+    <path
+        android:pathData="M 64,45 h 6 v 2 h -4 v 1 h 3 v 1.5 h -3 v 1.5 h 4 v 2 h -6 z"
+        android:fillColor="#F59E0B" />
+
+</vector>
